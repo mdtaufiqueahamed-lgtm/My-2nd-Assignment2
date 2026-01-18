@@ -1,0 +1,79 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+       
+    padding: 1.9em 12.5em;
+    height: 92px;
+}
+
+
+.nav-container{
+    height: 92px;
+    max-width: 1600px;
+    background-color: rgb(24, 17, 50);
+  
+    
+}
+
+
+.nav-heading {
+    width: 13.6em;
+    height: 2em;
+    color: white;
+}
+.menu {
+    display: flex;
+    
+    gap: 2em;
+    justify-content: center;
+    margin-right: 15em;
+    margin-top: .8em;
+    
+    
+    
+}
+.list-item {
+    list-style-type: none;
+}
+.text-item {
+    text-decoration-line: none;
+    font-size: 1em;
+    font-weight: 12.5em;
+    
+    color: rgb(209, 199, 199);
+}
+.btn {
+    height: 2.9em;
+    width: 8.43em;
+    border-radius: 62.5em;
+    background: var(--Linear, linear-gradient(47.64deg, rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),
+    rgba(145, 0, 248, 1)));
+    color: white;
+}
+
+ .banner-container {
+    max-width: 100em;
+    max-height: 47.5em;
+    background-image: url(assets/hero-bg.png);
+}
+ .banner-content {
+  padding: 100px 525px 101px 525px; 
+  margin-left: 200px;
+  
+} 
+.banner-h1 {
+    font-size: 5em;
+    font-weight: 56.25em;
+    color: white;
+}
+.banner-p {
+    font-size: 1em;
+    font-weight: 300px;
+    color: rgb(179, 175, 175);
+}
+
